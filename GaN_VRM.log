@@ -1,0 +1,15 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\SAI ATLA\Desktop\VRM_PROJECT\GaN_VRM.net
+Start Time: Mon Aug 17 21:08:21 2026
+solver = Alternate
+Maximum thread count: 10
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 15.805 seconds.
+
+Files loaded:
+C:\Users\SAI ATLA\Desktop\VRM_PROJECT\GaN_VRM.net
+C:\Users\SAI ATLA\AppData\Local\LTspice\lib\sub\Contrib\EPC\EPC2204.lib
+

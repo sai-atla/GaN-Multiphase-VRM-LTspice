@@ -1,0 +1,18 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\SAI ATLA\Desktop\VRM_PROJECT\Draft2.net
+Start Time: Thu Aug 20 14:41:56 2026
+solver = Alternate
+Maximum thread count: 10
+tnom = 27
+temp = 27
+method = trap
+C_OUT: Increased Cpar to 4.7e-10
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 2.219 seconds.
+
+Files loaded:
+C:\Users\SAI ATLA\Desktop\VRM_PROJECT\Draft2.net
+C:\Users\SAI ATLA\AppData\Local\LTspice\lib\cmp\standard.mos
+
+Measurement "v_out_avg" FAIL'ed
+Measurement "v_out_ripple" FAIL'ed
